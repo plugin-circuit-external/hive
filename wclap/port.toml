@@ -1,0 +1,26 @@
+version = "0.1.1"
+title = "Hive"
+description = "A note sequencer on a hexagonal grid: cursors walk across tiles and play their notes, started by a pulse or by incoming notes"
+authors = ["André Michelle"]
+license = "CC0-1.0"
+homepage = "https://github.com/andremichelle/open-webclap/tree/main/ports/hive"
+notice = """This is a modified copy of Hive by André Michelle, ports/hive in https://github.com/andremichelle/open-webclap at commit
+006dc71da24c7498809fed31e55fb9a16c4519d4.
+Changes: built with threads for hosts that run the audio on a thread of its own, the page's font is in the bundle."""
+
+[[component]]
+name = "open-webclap modules"
+license = "MIT"
+url = "https://github.com/andremichelle/open-webclap"
+revision = "006dc71da24c7498809fed31e55fb9a16c4519d4"
+note = "opendaw-clap and opendaw-page"
+paths = ["modules"]
+notice = ["modules/LICENSE"]
+
+[[component]]
+name = "Rubik"
+kind = "font"
+license = "OFL-1.1"
+url = "https://github.com/googlefonts/rubik"
+paths = ["page/fonts"]
+notice = ["page/fonts/OFL.txt"]
