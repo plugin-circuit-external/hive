@@ -17,6 +17,8 @@ pass, too. After every stop, jump and pattern change no note hangs.
   hang in a host that doesn't end them itself.
 - What the page and the audio both use is atomic, and an edited tile or a loaded state is checked before the audio can see it. The original is made for
   hosts with one thread.
+- A pattern with so many splits that all 64 cursors are in use no longer writes past their list; a cursor that finds no room ends, as
+  the original does with new ones.
 - The host learns the new values after loading a state.
 - The font Rubik is in the bundle. The original loads it from Google with every opening of the editor.
 

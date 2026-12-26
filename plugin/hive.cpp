@@ -604,7 +604,7 @@ static void run_tick(Hive *hive, int64_t tick, uint64_t time, double samples_per
         const Cursor &cursor = hive->cursors[slot];
         if (!inside(pattern, cursor.q, cursor.r)) {continue;}
         if (cursor.leaves > tick) {
-            next[count++] = cursor;
+            if (count < MAX_CURSORS) {next[count++] = cursor;} // splits before it may have filled the array
             continue;
         }
         if (cursor.hold ? !hive->down[cursor.key] : cursor.life > 0 && cursor.age + 1 > cursor.life) {continue;}
