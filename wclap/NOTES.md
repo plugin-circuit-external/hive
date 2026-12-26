@@ -26,4 +26,5 @@ pass, too. After every stop, jump and pattern change no note hangs.
 - When a host stops calling a plugin at once, for a bypass or because it was removed, a plugin can't send note offs any more. Then the host has to end them.
 - A jump of a beat or less is taken for the groove of a plugin before it, as in the original. So a loop shorter than one beat plays once and is then
   silent.
+- Not tested: in a DAW, in openDAW, and what hosts do with Hive's sounding notes on a bypass or a removal.
 - The automatic check hears Hive's notes as sines of the test page.
